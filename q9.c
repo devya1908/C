@@ -10,11 +10,14 @@ int main() {
     printf("Enter your marks: \n");
     scanf("%d", &marks);
 
-    if (marks > 30) {
-    printf("PASS \n");
+    if (marks <= 30) {
+    printf("FAIL \n");
     } 
+    else if (marks > 30 && marks <= 100 ) {
+        printf("PASS");
+    }
     else {
-        printf("FAIL");
+        printf("Please enter correct marks.");
     }
 
     return 0;
